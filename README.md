@@ -2,7 +2,7 @@
 
 Portfolio of Abhishek S Valsan, digital marketer for Meta Ads, SEO and short form video.
 
-**Live site:** https://abhisheksvalsanportfolio.netlify.app/
+**Live site:** https://abhisheksvalsan.in/
 
 ## Structure
 

@@ -7,3 +7,10 @@
   for = "/media/*"
   [headers.values]
     Cache-Control = "public, max-age=604800"
+
+# Send visitors on the old Netlify address to the custom domain
+[[redirects]]
+  from = "https://abhisheksvalsanportfolio.netlify.app/*"
+  to = "https://abhisheksvalsan.in/:splat"
+  status = 301
+  force = true
