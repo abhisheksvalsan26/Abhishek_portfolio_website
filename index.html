@@ -29,14 +29,59 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "WebSite",
+      "@id": "https://abhisheksvalsan.in/#website",
+      "url": "https://abhisheksvalsan.in/",
+      "name": "Abhishek S Valsan",
+      "inLanguage": "en",
+      "publisher": {"@id": "https://abhisheksvalsan.in/#person"}
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://abhisheksvalsan.in/#profile",
+      "url": "https://abhisheksvalsan.in/",
+      "name": "Abhishek S Valsan | Digital marketer for Meta Ads and SEO",
+      "isPartOf": {"@id": "https://abhisheksvalsan.in/#website"},
+      "mainEntity": {"@id": "https://abhisheksvalsan.in/#person"},
+      "dateModified": "2026-12-04"
+    },
+    {
       "@type": "Person",
+      "@id": "https://abhisheksvalsan.in/#person",
       "name": "Abhishek S Valsan",
       "jobTitle": "Digital marketer",
+      "description": "Digital marketer for Meta Ads, SEO, local SEO, social media and short form video. Worked with seven brands across the UK, the UAE and India.",
       "url": "https://abhisheksvalsan.in/",
       "email": "mailto:abhisheksvalsan@gmail.com",
       "telephone": "+918281572263",
       "sameAs": ["https://linkedin.com/in/abhisheksvalsan"],
       "knowsAbout": ["Meta Ads", "Search engine optimisation", "Local SEO", "Google Business Profile", "Conversion rate optimisation", "Short form video", "Content strategy"]
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://abhisheksvalsan.in/#service",
+      "name": "Abhishek S Valsan, digital marketing",
+      "url": "https://abhisheksvalsan.in/",
+      "email": "abhisheksvalsan@gmail.com",
+      "telephone": "+918281572263",
+      "image": "https://abhisheksvalsan.in/assets/og.png",
+      "founder": {"@id": "https://abhisheksvalsan.in/#person"},
+      "areaServed": [
+        {"@type": "Country", "name": "India"},
+        {"@type": "Country", "name": "United Arab Emirates"},
+        {"@type": "Country", "name": "United Kingdom"}
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Digital marketing services",
+        "itemListElement": [
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Meta Ads management"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Search engine optimisation"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Local SEO and Google Business Profile"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Social media and short form video"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Conversion rate optimisation"}}
+        ]
+      }
     },
     {
       "@type": "FAQPage",
