@@ -61,9 +61,9 @@
     },
     peely: {
       title: 'Peely Digital Media', meta: 'Print and gifting shop, Kerala. 2026',
-      outcome: 'On the first page of Google for print shops in Thuruthipuram',
+      outcome: '#1 on Google for top rated print shops in Thuruthipuram',
       shots: [
-        ['img/peely-local-search.jpg', 'Google local results for print shop in Thuruthipuram Kerala', 'Google local results for "print shop in thuruthipuram kerala": Peely Digital Media shows on the first page, rated 5.0.'],
+        ['img/peely-top-rated.jpg', 'Google local results for top rated print shop in Thuruthipuram Kerala', 'Google local results for "top rated print shop in thuruthipuram kerala" with the Top rated filter: Peely Digital Media is first, rated 5.0.'],
         ['img/peely-profile.jpg', 'Peely Digital Media Google Business Profile', 'The live Google Business Profile: rated 5.0 from 4 Google reviews.'],
         ['img/peely-posts.jpg', 'Google Posts from the Peely Digital Media profile', 'Keyword led Google Posts, each ending in a Call now button.']
       ],
@@ -71,7 +71,7 @@
       problem: 'An established print and gifting shop needed to show up when people in Thuruthipuram and North Paravur search Google for printing, banners and wedding cards.',
       strategy: 'Build the profile around the service and place searches locals actually make: flex banners, visiting cards, wedding cards, custom trophies and corporate gifts, paired with Thuruthipuram and North Paravur.',
       execution: 'Rewrote the business description around those keywords and set up a steady rhythm of Google Posts. Category, phone, hours and map location are complete, so the profile qualifies for map results.',
-      result: 'The shop now appears on the first page of Google\'s local results for "print shop in thuruthipuram kerala", rated 5.0 from 4 Google reviews. Six keyword led posts in under two weeks keep the profile active.',
+      result: 'Peely Digital Media now ranks first in Google\'s local results for "top rated print shop in thuruthipuram kerala", rated 5.0 from 4 Google reviews. Six keyword led posts in under two weeks keep the profile active.',
       tags: ['Local SEO', 'Google Business Profile', 'Google Posts', 'Keyword research', 'Copywriting']
     },
     aqiq: {
