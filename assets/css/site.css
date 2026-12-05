@@ -311,6 +311,23 @@ dialog[open]{animation:dialog-in 500ms var(--ease)}
 .page h2{margin-top:var(--s-300)}
 .page a:not(.btn){color:var(--text)}
 
+/* ---------- case study and about pages ---------- */
+.subpage{padding-top:var(--s-900);padding-bottom:var(--s-900);display:grid;gap:var(--s-600)}
+.subpage a:not(.btn){color:var(--text)}
+.subpage-head{display:grid;gap:var(--s-200);max-width:760px;justify-items:start}
+.crumbs ol{display:flex;flex-wrap:wrap;gap:var(--s-75)}
+.crumbs li + li::before{content:"/";margin-right:var(--s-75);color:var(--text-3)}
+.crumbs a{text-decoration:none;color:var(--text-2)!important;transition:color 300ms var(--ease)}
+.crumbs a:hover{color:var(--text)!important}
+.sub-section{display:grid;gap:var(--s-300)}
+.stat-card{display:grid;gap:var(--s-75);align-content:start}
+.prose{display:grid;gap:var(--s-200);max-width:680px}
+.about-top{display:grid;gap:var(--s-400);align-items:center}
+@media (min-width:768px){.about-top{grid-template-columns:240px 1fr}}
+.about-photo{border-radius:var(--r-3xl);max-width:240px}
+.link-list{display:grid;gap:var(--s-100)}
+.link-list a{display:inline-flex;align-items:center;gap:var(--s-75)}
+
 /* ---------- scroll reveal (B7) ---------- */
 .js [data-reveal]{opacity:0;transform:translateY(var(--s-400))}
 .js [data-reveal].in{opacity:1;transform:none;transition:opacity 700ms var(--ease),transform 700ms var(--ease)}

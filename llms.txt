@@ -40,7 +40,10 @@ GA4, Google Search Console, Meta Ads Manager, Meta Business Suite, SEMrush, Uber
 ## Pages
 
 - [Home and case studies](https://abhisheksvalsan.in/): positioning, results, case studies, showreel, experience, skills and FAQ
-- [Selected work](https://abhisheksvalsan.in/#work): case studies with screenshots
+- [About](https://abhisheksvalsan.in/about/): background, how he works, what he is open to, skills and tools
+- [AIBI Campus case study](https://abhisheksvalsan.in/work/aibi-campus/): Meta Ads lead generation, 508 leads at ₹131.59 average cost per lead, with Ads Manager screenshots
+- [Peely Digital Media case study](https://abhisheksvalsan.in/work/peely-digital-media/): local SEO and Google Business Profile for a print shop in Thuruthipuram, with Google screenshots
+- [Selected work](https://abhisheksvalsan.in/#work): all case studies with screenshots
 - [Experience](https://abhisheksvalsan.in/#experience): roles, newest first
 - [FAQ](https://abhisheksvalsan.in/#faq): availability, channels, tools and how to start
 - [Privacy](https://abhisheksvalsan.in/privacy.html)
