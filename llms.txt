@@ -40,6 +40,8 @@ GA4, Google Search Console, Meta Ads Manager, Meta Business Suite, SEMrush, Uber
 ## Pages
 
 - [Home and case studies](https://abhisheksvalsan.in/): positioning, results, case studies, showreel, experience, skills and FAQ
+- [Meta Ads management in Kochi](https://abhisheksvalsan.in/meta-ads-kochi/): lead form and click to WhatsApp campaigns for businesses in Kochi, Ernakulam and Kerala
+- [Local SEO and Google Business Profile in Ernakulam](https://abhisheksvalsan.in/local-seo-ernakulam/): map results and local search for businesses in Ernakulam, Kochi and North Paravur
 - [About](https://abhisheksvalsan.in/about/): background, how he works, what he is open to, skills and tools
 - [AIBI Campus case study](https://abhisheksvalsan.in/work/aibi-campus/): Meta Ads lead generation, 508 leads at ₹131.59 average cost per lead, with Ads Manager screenshots
 - [Peely Digital Media case study](https://abhisheksvalsan.in/work/peely-digital-media/): local SEO and Google Business Profile for a print shop in Thuruthipuram, with Google screenshots
