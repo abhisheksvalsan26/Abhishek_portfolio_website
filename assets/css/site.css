@@ -181,6 +181,8 @@ p,li,dd,figcaption,summary{text-wrap:pretty}
 .media img{width:100%;height:auto}
 .js .media img{opacity:0;transition:opacity 500ms var(--ease)}
 .js .media img.loaded{opacity:1}
+/* hero images are the LCP: paint them as soon as they arrive, without waiting for site.js */
+.js .hero .media img{opacity:1;transition:none}
 
 /* ---------- tagline reveal (B11) ---------- */
 .tagline{padding-block:var(--s-800)}
