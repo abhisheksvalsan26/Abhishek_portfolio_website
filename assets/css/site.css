@@ -311,6 +311,15 @@ dialog[open]{animation:dialog-in 500ms var(--ease)}
 .footer a{text-decoration:none;transition:color 300ms var(--ease)}
 .footer a:hover{color:var(--text)}
 
+/* ---------- cookie consent (assets/js/consent.js) ---------- */
+.consent{position:fixed;left:var(--s-200);right:var(--s-200);bottom:var(--s-200);z-index:70;display:grid;gap:var(--s-100);max-width:420px;padding:var(--s-300);border:1px solid var(--line-2);border-radius:var(--r-2xl);background:var(--surface);opacity:0;transform:translateY(var(--s-300));transition:opacity 500ms var(--ease),transform 500ms var(--ease)}
+.consent[hidden]{display:none}
+.consent.open{opacity:1;transform:none}
+.consent a{color:var(--text)}
+.consent-actions{display:grid;grid-template-columns:1fr 1fr;gap:var(--s-75);margin-top:var(--s-75)}
+.consent-link{transition:color 300ms var(--ease)}
+.consent-link:hover{color:var(--text)}
+
 /* ---------- simple pages (privacy, terms, 404) ---------- */
 .page{max-width:680px;padding-top:var(--s-900);padding-bottom:var(--s-900);display:grid;gap:var(--s-300)}
 .page h2{margin-top:var(--s-300)}
@@ -347,6 +356,7 @@ dialog[open]{animation:dialog-in 500ms var(--ease)}
   .faq details[open] .answer{animation:fade-in 300ms var(--ease)}
   .btn:active,.case-small:active,.pl-item:active,.icon-btn:active{transform:none}
   .posts .media:nth-child(2){transform:none}
+  .consent{transform:none;transition:opacity 300ms var(--ease)}
 }
 @keyframes fade-in{from{opacity:0}to{opacity:1}}
 

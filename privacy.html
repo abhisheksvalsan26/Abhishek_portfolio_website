@@ -2,29 +2,27 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- Consent defaults: Google and Meta tags stay off until the visitor accepts -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  gtag('set', 'ads_data_redaction', true);
+  try {
+    if (localStorage.getItem('av-consent') === 'granted') {
+      gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    }
+  } catch (e) {}
+</script>
 <!-- Google Tag Manager -->
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MFWND5JP"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
   dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
-  function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script>
 <!-- End Google Tag Manager -->
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1162048639906745');
-fbq('track', 'PageView');
-</script>
-<!-- End Meta Pixel Code -->
+<!-- Meta Pixel: loaded by /assets/js/consent.js only after the visitor accepts -->
+<script src="/assets/js/consent.js" defer></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy | Abhishek S Valsan</title>
 <meta name="description" content="How this portfolio site handles your data.">
@@ -35,11 +33,6 @@ fbq('track', 'PageView');
 <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
-<!-- Meta Pixel Code (no JavaScript fallback) -->
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1162048639906745&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
 <a class="skip-link button-sm" href="#main">Skip to content</a>
 <header>
   <nav class="nav" aria-label="Main">
@@ -54,8 +47,11 @@ src="https://www.facebook.com/tr?id=1162048639906745&ev=PageView&noscript=1"
     <p class="body-3 muted">This is a personal portfolio. It is built to collect as little as possible.</p>
     <h2 class="heading-6">What this site collects</h2>
     <p class="body-3 muted">There are no forms, so nothing you type is collected. Fonts, icons, images and videos are all served from this site.</p>
-    <p class="body-3 muted">This site uses Google Analytics through Google Tag Manager to understand how people find and use it. This sets cookies in your browser. See Google's own privacy policy for how it handles that data.</p>
-    <p class="body-3 muted">This site also uses the Meta Pixel to measure visits and to show relevant ads on Facebook and Instagram. It sets cookies and sends Meta details such as the pages you view and your browser type. See Meta's own privacy policy for how it handles that data.</p>
+    <h2 class="heading-6">Cookies and your choice</h2>
+    <p class="body-3 muted">When you first visit, a banner asks whether you accept cookies. Nothing that sets analytics or advertising cookies runs until you choose Accept. If you choose Reject, or make no choice, those cookies are not set.</p>
+    <p class="body-3 muted">If you accept, this site uses Google Analytics through Google Tag Manager to understand how people find and use it. Google Tag Manager still loads before you choose, but it is told that you have not agreed, so Google Analytics sets no cookies. Google may still receive basic signals without cookies, such as that a page was viewed, which it uses to estimate visits. See Google's own privacy policy for how it handles data.</p>
+    <p class="body-3 muted">If you accept, this site also loads the Meta Pixel to measure visits and to show relevant ads on Facebook and Instagram. It sets cookies and sends Meta details such as the pages you view and your browser type. The Meta Pixel does not load at all unless you accept. See Meta's own privacy policy for how it handles that data.</p>
+    <p class="body-3 muted">Your choice is saved in your browser's local storage so the banner doesn't ask again. You can change it at any time with Cookie settings at the bottom of every page. If you change to Reject, this site removes the Google Analytics and Meta Pixel cookies it can reach.</p>
     <h2 class="heading-6">Hosting</h2>
     <p class="body-3 muted">The site is hosted by Netlify, which keeps standard server logs (such as IP address and browser type) to run and protect its service. See Netlify's own privacy policy for details.</p>
     <h2 class="heading-6">If you contact me</h2>
