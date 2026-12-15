@@ -26,7 +26,8 @@ Static site, no build step. Open `index.html` in a browser to preview.
 
 - **Case study popups:** edit the `CASES` object in `assets/js/site.js`.
 - **Videos:** add `media/<key>.mp4`, `media/<key>.jpg` and `media/<key>-thumb.jpg`, then add an entry to `VIDEOS` in `assets/js/site.js`.
-- **New icons:** the icon font is trimmed to the icons in use. Add the icon's class to `site.css` and re-subset `Phosphor.woff2` from `@phosphor-icons/web`.
+- **New icons:** the icon font is trimmed to the icons in use. Add the icon's class to `site.css` and re-subset `Phosphor.woff2` from `@phosphor-icons/web`. The font is embedded in `site.css` as base64 (the `Phosphor` `@font-face`), so paste the new file's base64 there too.
+- **Fonts:** the Geist files are subset to Latin, Latin 1, curly quotes, bullets and the rupee sign. If the site needs another character, subset again from the full Geist release. Fonts are cached for a year (`netlify.toml`), so give a changed font file a new name.
 
 ## Design rules
 

@@ -14,11 +14,16 @@
     }
   } catch (e) {}
 </script>
-<!-- Google Tag Manager -->
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MFWND5JP"></script>
+<!-- Google Tag Manager: gtm.js is fetched after the page has loaded, so it doesn't compete with the first paint -->
 <script>
   dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
   gtag('js', new Date());
+  addEventListener('load', function () {
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-MFWND5JP';
+    document.head.appendChild(s);
+  });
 </script>
 <!-- End Google Tag Manager -->
 <!-- Meta Pixel: loaded by /assets/js/consent.js only after the visitor accepts -->
@@ -108,7 +113,7 @@
         <span class="body-3 muted">in local results for “top rated print shop in thuruthipuram kerala” with Google's Top rated filter on (December 2026), rated 5.0 from 4 reviews. Six keyword led Google Posts went out in under two weeks.</span>
         <a class="title-4" href="/work/peely-digital-media/">Read the case study with screenshots <i class="ph ph-arrow-right icon-sm" aria-hidden="true"></i></a>
       </div>
-      <div class="dlg-shots"><figure><div class="media"><img src="/img/peely-top-rated.jpg" alt="Google local results for top rated print shop in Thuruthipuram Kerala, with Peely Digital Media in first place, rated 5.0" width="1825" height="834" loading="lazy"></div><figcaption class="caption-2 muted">Google local results with the Top rated filter on, December 2026.</figcaption></figure></div>
+      <div class="dlg-shots"><figure><div class="media"><img src="/img/peely-top-rated-1825.webp" srcset="/img/peely-top-rated-640.webp 640w, /img/peely-top-rated-1280.webp 1280w, /img/peely-top-rated-1825.webp 1825w" sizes="(min-width: 1200px) 1136px, 92vw" alt="Google local results for top rated print shop in Thuruthipuram Kerala, with Peely Digital Media in first place, rated 5.0" width="1825" height="834" loading="lazy"></div><figcaption class="caption-2 muted">Google local results with the Top rated filter on, December 2026.</figcaption></figure></div>
     </section>
 
     <section class="sub-section" aria-labelledby="included-title">

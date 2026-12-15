@@ -201,13 +201,15 @@
         <span><span class="title-4" style="display:block">${esc(v.title)}</span><span class="caption-2 muted">${esc(v.format)}, ${esc(v.client)}</span></span>
       </button></li>`).join('');
   };
-  const select = (key, autoplay = false) => {
+  const select = (key, autoplay = false, media = true) => {
     const v = VIDEOS.find(x => x.key === key); if (!v) return;
     current = v;
     frame.dataset.orient = v.orient;
     err.classList.remove('show');
-    video.poster = `media/${v.key}.jpg`;
-    video.src = `media/${v.key}.mp4`;
+    if (media) {
+      video.poster = `media/${v.key}.jpg`;
+      video.src = `media/${v.key}.mp4`;
+    }
     video.setAttribute('aria-label', `Video: ${v.title}`);
     $('#now-kicker').textContent = `${v.format}, ${v.client}`;
     $('#now-title').textContent = v.title;
@@ -235,7 +237,14 @@
     });
   });
   playlist.addEventListener('click', e => { const b = e.target.closest('.pl-item'); if (b) select(b.dataset.key, true); });
-  renderList(); select(current.key);
+  renderList(); select(current.key, false, false);
+  // Load the first poster and video only when the showreel comes near the screen,
+  // so they don't compete with the hero on the first load.
+  const loadStage = () => { if (!video.getAttribute('src')) select(current.key); };
+  if ('IntersectionObserver' in window) {
+    const vio = new IntersectionObserver(en => { if (en.some(e => e.isIntersecting)) { vio.disconnect(); loadStage(); } }, { rootMargin: '800px 0px' });
+    vio.observe($('#showreel'));
+  } else loadStage();
 
   /* ---------- case study dialog ---------- */
   const dlg = $('#case-dialog');

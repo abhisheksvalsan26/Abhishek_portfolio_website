@@ -3,10 +3,33 @@
   command = "echo 'Static site, no build step'"
   publish = "."
 
+# Browser caching. Fonts never change in place (rename a changed font), so they are cached for a year.
+# Images and media are cached for 30 days: give a replaced screenshot a new file name.
+# CSS and JS keep their names between deploys, so they are cached for one hour only.
+[[headers]]
+  for = "/assets/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
+
 [[headers]]
   for = "/media/*"
   [headers.values]
-    Cache-Control = "public, max-age=604800"
+    Cache-Control = "public, max-age=2592000"
+
+[[headers]]
+  for = "/assets/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  for = "/assets/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
 
 # Send visitors on the old Netlify address to the custom domain
 [[redirects]]

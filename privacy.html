@@ -14,11 +14,16 @@
     }
   } catch (e) {}
 </script>
-<!-- Google Tag Manager -->
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MFWND5JP"></script>
+<!-- Google Tag Manager: gtm.js is fetched after the page has loaded, so it doesn't compete with the first paint -->
 <script>
   dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
   gtag('js', new Date());
+  addEventListener('load', function () {
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-MFWND5JP';
+    document.head.appendChild(s);
+  });
 </script>
 <!-- End Google Tag Manager -->
 <!-- Meta Pixel: loaded by /assets/js/consent.js only after the visitor accepts -->

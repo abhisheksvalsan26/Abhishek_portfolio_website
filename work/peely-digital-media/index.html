@@ -14,11 +14,16 @@
     }
   } catch (e) {}
 </script>
-<!-- Google Tag Manager -->
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MFWND5JP"></script>
+<!-- Google Tag Manager: gtm.js is fetched after the page has loaded, so it doesn't compete with the first paint -->
 <script>
   dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
   gtag('js', new Date());
+  addEventListener('load', function () {
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-MFWND5JP';
+    document.head.appendChild(s);
+  });
 </script>
 <!-- End Google Tag Manager -->
 <!-- Meta Pixel: loaded by /assets/js/consent.js only after the visitor accepts -->
@@ -116,7 +121,7 @@
       <h2 class="heading-5" id="shots-title">Screenshots from Google</h2>
       <div class="dlg-shots">
         <figure>
-          <div class="media"><img src="/img/peely-top-rated.jpg" alt="Google local results for top rated print shop in Thuruthipuram Kerala, with Peely Digital Media in first place, rated 5.0" width="1825" height="834"></div>
+          <div class="media"><img src="/img/peely-top-rated-1825.webp" srcset="/img/peely-top-rated-640.webp 640w, /img/peely-top-rated-1280.webp 1280w, /img/peely-top-rated-1825.webp 1825w" sizes="(min-width: 1200px) 1136px, 92vw" alt="Google local results for top rated print shop in Thuruthipuram Kerala, with Peely Digital Media in first place, rated 5.0" width="1825" height="834"></div>
           <figcaption class="caption-2 muted">Google local results for “top rated print shop in thuruthipuram kerala” with the Top rated filter: Peely Digital Media is first, rated 5.0. <a href="/img/peely-top-rated.jpg">Open full size</a></figcaption>
         </figure>
         <figure>
@@ -128,11 +133,11 @@
           <figcaption class="caption-2 muted">Google AI Mode for the same search calls Peely Digital Media the highest rated local option for printing and design in Thuruthipuram. <a href="/img/peely-ai-mode.webp">Open full size</a></figcaption>
         </figure>
         <figure>
-          <div class="media"><img src="/img/peely-profile.jpg" alt="Peely Digital Media Google Business Profile rated 5.0 from 4 reviews" width="752" height="518" loading="lazy"></div>
+          <div class="media"><img src="/img/peely-profile-752.webp" srcset="/img/peely-profile-640.webp 640w, /img/peely-profile-752.webp 752w" sizes="(min-width: 1200px) 1136px, 92vw" alt="Peely Digital Media Google Business Profile rated 5.0 from 4 reviews" width="752" height="518" loading="lazy"></div>
           <figcaption class="caption-2 muted">The live Google Business Profile: rated 5.0 from 4 Google reviews. <a href="/img/peely-profile.jpg">Open full size</a></figcaption>
         </figure>
         <figure>
-          <div class="media"><img src="/img/peely-posts.jpg" alt="Google Posts from the Peely Digital Media profile" width="752" height="430" loading="lazy"></div>
+          <div class="media"><img src="/img/peely-posts-752.webp" srcset="/img/peely-posts-640.webp 640w, /img/peely-posts-752.webp 752w" sizes="(min-width: 1200px) 1136px, 92vw" alt="Google Posts from the Peely Digital Media profile" width="752" height="430" loading="lazy"></div>
           <figcaption class="caption-2 muted">Keyword led Google Posts, each ending in a Call now button. <a href="/img/peely-posts.jpg">Open full size</a></figcaption>
         </figure>
       </div>
