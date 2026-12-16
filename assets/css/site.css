@@ -167,6 +167,7 @@ p,li,dd,figcaption,summary{text-wrap:pretty}
 .badge{display:inline-flex;align-items:center;gap:var(--s-75);padding:var(--s-50) var(--s-100);border:1px solid var(--line-2);border-radius:var(--r-full);background:var(--surface)}
 .dot{width:var(--s-75);height:var(--s-75);border-radius:var(--r-full);background:var(--ok)}
 .hero-title{font-weight:700;letter-spacing:-0.045em;padding-bottom:var(--s-75);background:linear-gradient(90deg,#FFFFFF 0%,#9B9B9B 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-kicker{display:block;margin-bottom:var(--s-200);color:var(--text-2);letter-spacing:0}
 .hero-sub{max-width:680px}
 .proof-row{display:grid;gap:var(--s-75);margin-top:var(--s-200)}
 .brands{display:flex;flex-wrap:wrap;gap:var(--s-75) var(--s-300)}
