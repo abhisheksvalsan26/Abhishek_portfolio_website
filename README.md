@@ -15,7 +15,7 @@ favicon.svg         Site icon
 assets/css/site.css Design system and all styles
 assets/js/site.js   Behaviour, plus the case study (CASES) and video (VIDEOS) content
 assets/fonts/       Geist (self hosted) and a trimmed Phosphor icon font
-assets/og.png       Social sharing image
+assets/og-asv.png   Social sharing image
 img/                Case study screenshots
 media/              Videos, posters and playlist thumbnails
 ```
