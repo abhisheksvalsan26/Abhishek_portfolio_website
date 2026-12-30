@@ -169,6 +169,10 @@ p,li,dd,figcaption,summary{text-wrap:pretty}
 .hero-title{font-weight:700;letter-spacing:-0.045em;padding-bottom:var(--s-75);background:linear-gradient(90deg,#FFFFFF 0%,#9B9B9B 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero-kicker{display:block;margin-bottom:var(--s-200);color:var(--text-2);letter-spacing:0}
 .hero-sub{max-width:680px}
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s-200) var(--s-300)}
+.hire-link{color:var(--text-2);text-decoration:underline;text-underline-offset:4px}
+.hire-link:hover{color:var(--text)}
+#hiring{scroll-margin-top:var(--s-900)}
 .proof-row{display:grid;gap:var(--s-75);margin-top:var(--s-200)}
 .brands{display:flex;flex-wrap:wrap;gap:var(--s-75) var(--s-300)}
 .hero-visual{margin-top:var(--s-700);padding:var(--s-200);border:1px solid var(--line);border-radius:var(--r-3xl);background:var(--surface);display:grid;gap:var(--s-200)}
